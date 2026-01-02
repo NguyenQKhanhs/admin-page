@@ -1,0 +1,8 @@
+{
+  "name": "AdminPro Ultimate Dashboard",
+  "description": "A comprehensive, high-fidelity React admin dashboard featuring AI character management, sales analytics, order tracking, and task management with built-in Gemini insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
